@@ -61,9 +61,11 @@ Final Front Panel:
 
 
 Final Block Diagram:
+
 <img width="857" height="518" alt="image" src="https://github.com/user-attachments/assets/1de1e30b-2011-4f42-a280-cdfda4583485" />
 
 Final Front Panel:
+
 <img width="912" height="458" alt="image" src="https://github.com/user-attachments/assets/675d09df-834a-460a-9d10-e184f3a4890d" />
 
 
